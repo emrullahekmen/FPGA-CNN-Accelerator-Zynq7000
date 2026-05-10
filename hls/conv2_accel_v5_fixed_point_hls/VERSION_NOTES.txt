@@ -1,0 +1,32 @@
+Version: conv2_accel_v5_fixed_point_hls
+
+Purpose:
+Fixed-point baseline version of Conv2 + ReLU accelerator.
+
+Status:
+- Vitis HLS C simulation passed
+- Fixed-point golden output matches accelerator output
+- C synthesis completed successfully
+- Resource usage fits PYNQ-Z2
+
+Target:
+PYNQ-Z2 / xc7z020clg400-1
+
+Clock:
+Target clock: 10 ns
+Estimated clock: 7.300 ns
+
+Latency:
+139423 cycles
+1.394 ms
+
+Resource usage:
+BRAM_18K: 7 / 280 = 2%
+DSP: 72 / 220 = 32%
+FF: 7362 / 106400 = 6%
+LUT: 8181 / 53200 = 15%
+
+Conclusion:
+This version is feasible for PYNQ-Z2.
+Latency is similar to v1, but fixed-point arithmetic provides a better foundation for further optimization.
+Next step should be a controlled fixed-point unroll version.

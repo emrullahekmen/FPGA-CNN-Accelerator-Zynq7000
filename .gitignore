@@ -1,0 +1,57 @@
+# Vivado generated files
+*.jou
+*.log
+*.str
+*.wdb
+*.bit
+*.ltx
+.cache/
+.hw/
+.ip_user_files/
+.sim/
+.runs/
+.gen/
+.Xil/
+
+# Vitis generated files
+Debug/
+Release/
+build/
+.vscode/
+.metadata/
+.ide/
+*.elf
+*.bin
+*.o
+*.d
+compile_commands.json
+.clangd
+
+# HLS generated project outputs
+conv2_accel_project/
+**/conv2_accel_project/
+solution*/
+**/solution*/
+.autopilot/
+**/.autopilot/
+.Xil/
+**/.Xil/
+*.adb
+*.db
+
+# HLS/Vitis temporary binaries
+conv2_tb
+conv2_tb_*
+*.exe
+
+# Optional exported IP zip
+*.zip
+
+# Python / cache
+__pycache__/
+*.pyc
+
+# OS/editor
+.DS_Store
+*.swp
+*~
